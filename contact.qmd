@@ -1,5 +1,5 @@
 ---
-title: "Contact – Tutoring – Dr Ian Henry"
+title: "Contact – Tutoring"
 ---
 
 ::: {.hero}

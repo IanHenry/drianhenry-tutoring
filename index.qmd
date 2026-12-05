@@ -1,5 +1,5 @@
 ---
-title: "Biology & Data Science Tutoring – Dr Ian Henry"
+title: "Biology & Data Science Tutoring"
 description: "One-to-one online tutoring in biology, computational biology and data analysis (Python and R), from A-Level to undergraduate, Master's and PhD."
 author: "Dr Ian Henry"
 keywords: ["A-Level biology tutor", "biology tutor", "bioinformatics tutor", "computational biology tutor", "Python for biology", "R for biology", "PhD mentoring"]
