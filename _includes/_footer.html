@@ -1,11 +1,22 @@
-<div class="site-footer">
- <div class="footer-content">
-   © 2025 Dr Ian Henry. All rights reserved.<br>
-   <a href="https://drianhenry.co.uk/privacy.html">Privacy Policy</a> |
-   <a href="https://drianhenry.co.uk/credits.html">Image Credits</a> |
-   <a href="/contact.html">Contact</a>
+<footer class="site-footer">
+  <div class="footer-content">
+    <div>
+      <div class="footer-name">Dr Ian Henry</div>
+      <p>Data science and AI leadership, Cambridge, UK</p>
+      <p>© <span id="footer-year">2026</span> Dr Ian Henry</p>
+    </div>
+    <div>
+      <nav aria-label="Sites">
+        <a href="https://drianhenry.co.uk">Main site</a>
+        <a href="https://consulting.drianhenry.co.uk">Consulting</a>
+        <a href="https://coaching.drianhenry.co.uk">Coaching</a>
+        <a href="https://tutoring.drianhenry.co.uk">Tutoring</a>
+      </nav>
+      <div class="footer-links"><a href="/contact.html">Contact</a> <a href="https://www.linkedin.com/in/ian-henry-a0348515/">LinkedIn</a> <a href="https://drianhenry.co.uk/privacy.html">Privacy</a> <a href="https://drianhenry.co.uk/credits.html">Image credits</a></div>
+    </div>
   </div>
-</div>
+</footer>
+<script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
 
 <!-- Cal element-click embed code -->
 <script type="text/javascript">
@@ -50,7 +61,7 @@ Cal.ns["tutoring-intro-session"]("ui", {
   (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
 Cal("init", "tutoring-intro-session", {origin:"https://app.cal.com"});
 
-  Cal.ns["tutoring-intro-session"]("floatingButton", {"calLink":"drianhenry/tutoring-intro-session","config":{"layout":"month_view"},"buttonText":"Sign up for a free 30 min introductory session","buttonColor":"#1378de"}); 
+  Cal.ns["tutoring-intro-session"]("floatingButton", {"calLink":"drianhenry/tutoring-intro-session","config":{"layout":"month_view"},"buttonText":"Book a free 30-minute intro session","buttonColor":"#1e9cf0","buttonTextColor":"#0b1724"}); 
   Cal.ns["tutoring-intro-session"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
   </script>
   <!-- Cal floating-popup embed code ends -->
@@ -80,12 +91,9 @@ Cal("init", "tutoring-intro-session", {origin:"https://app.cal.com"});
     adjustCalButton();
 
     // Watch for clicks on cookie banner accept button
-    const acceptBtn = document.getElementById('accept-cookies');
-    if (acceptBtn) {
-      acceptBtn.addEventListener('click', () => {
-        setTimeout(adjustCalButton, 300); // give time for banner to hide
-      });
-    }
+    document.addEventListener('cookie-choice', () => {
+      setTimeout(adjustCalButton, 300); // give time for banner to hide
+    });
 
     // Also adjust periodically in case Cal loads slowly
     setTimeout(adjustCalButton, 1000);

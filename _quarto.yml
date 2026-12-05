@@ -5,18 +5,22 @@ project:
     - images
 
 website:
-  title: "Tutoring – Dr Ian Henry"
+  title: "Dr Ian Henry"
   site-url: "https://tutoring.drianhenry.co.uk"
+  search: false
   favicon: images/favicon.ico
   navbar:
+    background: light
+    logo: images/mark.png
+    logo-alt: "Dr Ian Henry logo"
     left:
       - text: Home
         href: index.qmd
       - text: Contact
         href: contact.qmd
     right:
-      - href: https://drianhenry.co.uk
-        text: Main
+      - text: "Ian's profile ↗"
+        href: https://drianhenry.co.uk
 
 format:
   html:

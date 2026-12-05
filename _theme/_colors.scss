@@ -1,10 +1,5 @@
-@use "sass:color";
-
-// Primary & secondary colors
-$primary: #004d40;   // Deep teal
-$secondary: #26a69a; // Lively accent
-
-// Background & text
-$bg-light: #e0f2f1;     // Soft light teal
-$text-color: #1b3a34;   // Dark teal for readability
-$heading-color: #00332e; // Strong heading color
+/* Signature colour for the tutoring site. Brand colours and layout live in _base.css. */
+:root {
+  --accent: #0d8a7c;
+  --accent-soft: #e4f5f2;
+}

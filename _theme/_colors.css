@@ -1,3 +1,5 @@
-
-
-/*# sourceMappingURL=_colors.css.map */
+/* Signature colour for the tutoring site. Brand colours and layout live in _base.css. */
+:root {
+  --accent: #0d8a7c;
+  --accent-soft: #e4f5f2;
+}

@@ -1,22 +1,22 @@
 ---
-title: Contact Tutoring
+title: "Contact – Tutoring – Dr Ian Henry"
 ---
 
-# Contact Me
+::: {.hero}
 
-Interested in tutoring or mentoring? Reach out:
+# Get in touch
 
-<div style="text-align:left; margin:2rem 0;">
-  <button 
-    class="btn btn-primary btn-lg"
+[A free first session to talk through what you're studying, where you're stuck and what you're aiming for.]{.lede}
+
+<div style="margin:1.75rem 0 0.5rem;">
+  <button class="btn btn-lg"
     data-cal-link="drianhenry/tutoring-intro-session"
     data-cal-namespace="tutoring-intro-session"
     data-cal-config='{"layout":"month_view"}'>
-    Book a Free Intro Session
+    Book a free 30-minute intro session
   </button>
 </div>
+:::
 
-**Email:** [tutoring@drianhenry.co.uk](mailto:tutoring@drianhenry.co.uk)
-
+**Email:** [tutoring@drianhenry.co.uk](mailto:tutoring@drianhenry.co.uk)  
 **LinkedIn:** [Dr Ian Henry](https://www.linkedin.com/in/ian-henry-a0348515/)
-
