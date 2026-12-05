@@ -4,10 +4,11 @@ description: "One-to-one online tutoring in biology, computational biology and d
 author: "Dr Ian Henry"
 keywords: ["A-Level biology tutor", "biology tutor", "bioinformatics tutor", "computational biology tutor", "Python for biology", "R for biology", "PhD mentoring"]
 canonical: "https://tutoring.drianhenry.co.uk/"
-og-title: "Biology & Data Science Tutoring – Dr Ian Henry"
-og-description: "One-to-one online tutoring in biology, computational biology and data analysis, from A-Level to PhD."
-og-image: "images/hero-tutoring.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "One-to-one online tutoring in biology, computational biology and data analysis, from A-Level to PhD."
+twitter-card:
+  description: "One-to-one online tutoring in biology, computational biology and data analysis, from A-Level to PhD."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero .hero-v2}

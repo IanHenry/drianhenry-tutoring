@@ -1,5 +1,7 @@
 ---
 title: "Contact – Tutoring"
+description: "A free first session to talk through what you're studying, where you're stuck and what you're aiming for."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}
